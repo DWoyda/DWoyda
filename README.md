@@ -25,7 +25,7 @@ With a background in geospatial engineering, I’m currently transitioning into 
 ---
 ⏳ **Next portfolio update**
 <!-- TIMER_START -->
-14 days remaining
+13 days remaining
 <!-- TIMER_END -->
 *Timer resets automatically every second Sunday at 20:00 (PL time).*
 
